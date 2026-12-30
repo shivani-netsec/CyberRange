@@ -1,4 +1,4 @@
-# SOC Cyber Range Lab Architecture
+# Cyber Range Lab Architecture
 
 
 
