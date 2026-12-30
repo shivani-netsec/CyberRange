@@ -1,4 +1,4 @@
-# SOC Cyber Range Lab
+# Cyber Range Lab
 
 A virtual cybersecurity lab built to practice Blue Team operations, SIEM monitoring, security event investigation, attack simulation, and incident response.
 
