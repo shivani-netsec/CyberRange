@@ -1,4 +1,4 @@
-# SOC Cyber Range - Attack Scenarios
+# Cyber Range - Attack Scenarios
 
 These scenarios were performed in a controlled VirtualBox lab for defensive security practice.
 
