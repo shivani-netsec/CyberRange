@@ -1,4 +1,4 @@
-# SOC Cyber Range - Detection Coverage
+# Cyber Range - Detection Coverage
 
 
 
