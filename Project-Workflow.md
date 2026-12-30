@@ -1,4 +1,4 @@
-# SOC Cyber Range Lab - Project Workflow
+# Cyber Range Lab - Project Workflow
 
 
 
